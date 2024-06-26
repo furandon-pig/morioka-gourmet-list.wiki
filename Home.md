@@ -1,1 +1,6 @@
-Welcome to the morioka-gourmet-list wiki!
+# 盛岡グルメリスト
+
+ * [[[盛岡エリア]]
+ * [[花巻エリア]]
+ * [[遠野エリア]]
+ * [[北上エリア]]
